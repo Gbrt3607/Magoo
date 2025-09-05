@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header{
+    background: rgb(1, 1, 1);
+    color: white;
+    padding: 15px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li{
+    margin: 0 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    padding: 20px;
+}
+
+.conteudo{
+    display: flex;
+    gap: 20px;
+}
+
+.texto{
+    flex: 1;
+}
+
+.imagem{
+    flex: 1;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+footer{
+    background: rgb(0, 0, 0);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px){
+
+nav ul{
+    flex-direction: column;
+    text-align: center;
+}
+.conteudo{
+    flex-direction: column;
+}
+
+
+}
+header:hover{
+    cursor: pointer; /*some o mouse e aparece uma mãozinha*/
+    opacity: 0.8; /* deixa o item mais claro ao passar o mouse*/
+    /* hover serve para fazer uma ação no mouse*/
+    font-size: 40px; /* muda o tamanho da escrita*/
+    transition: 0.7s;
+}
+.contact :hover{
+     cursor: pointer; /*some o mouse e aparece uma mãozinha*/
+    opacity: 0.8; /* deixa o item mais claro ao passar o mouse*/
+    /* hover serve para fazer uma ação no mouse*/
+    font-size: 40px; /* muda o tamanho da escrita*/
+    transition: 0.7s;
+}
